@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="768.0" prefWidth="1366.0" style="-fx-background-color: white;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <TextField layoutX="536.0" layoutY="154.0" prefHeight="82.0" prefWidth="287.0" style="-fx-background-color: fff; -fx-border-color: black; -fx-border-radius: 10;">
+         <font>
+            <Font name="DS-Digital Bold" size="45.0" />
+         </font></TextField>
+      <GridPane alignment="CENTER" layoutX="529.0" layoutY="255.0" prefHeight="375.0" prefWidth="297.0">
+        <columnConstraints>
+          <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <Button fx:id="digit2" mnemonicParsing="false" prefHeight="113.0" prefWidth="137.0" style="-fx-background-color: white; -fx-border-color: black; -fx-border-radius: 10;" text="2" GridPane.columnIndex="1">
+               <GridPane.margin>
+                  <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+               </GridPane.margin>
+               <font>
+                  <Font name="Rubik Medium" size="30.0" />
+               </font>
+            </Button>
+            <Button fx:id="digit1" mnemonicParsing="false" prefHeight="247.0" prefWidth="196.0" style="-fx-background-color: white; -fx-border-color: black; -fx-border-radius: 10;" text="1">
+               <GridPane.margin>
+                  <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+               </GridPane.margin>
+               <font>
+                  <Font name="Rubik Medium" size="30.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" prefHeight="168.0" prefWidth="218.0" style="-fx-background-color: white; -fx-border-color: black; -fx-border-radius: 10;" text="3" GridPane.columnIndex="2">
+               <GridPane.margin>
+                  <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+               </GridPane.margin>
+               <font>
+                  <Font name="Rubik Medium" size="30.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" prefHeight="338.0" prefWidth="352.0" style="-fx-background-color: white; -fx-border-color: black; -fx-border-radius: 10;" text="4" GridPane.rowIndex="1">
+               <GridPane.margin>
+                  <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+               </GridPane.margin>
+               <font>
+                  <Font name="Rubik Medium" size="30.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" prefHeight="250.0" prefWidth="302.0" style="-fx-background-color: white; -fx-border-color: black; -fx-border-radius: 10;" text="5" GridPane.columnIndex="1" GridPane.rowIndex="1">
+               <GridPane.margin>
+                  <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+               </GridPane.margin>
+               <font>
+                  <Font name="Rubik Medium" size="30.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" prefHeight="245.0" prefWidth="283.0" style="-fx-background-color: white; -fx-border-color: black; -fx-border-radius: 10;" text="6" GridPane.columnIndex="2" GridPane.rowIndex="1">
+               <GridPane.margin>
+                  <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+               </GridPane.margin>
+               <font>
+                  <Font name="Rubik Medium" size="28.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" prefHeight="237.0" prefWidth="243.0" style="-fx-border-color: black; -fx-border-radius: 10; -fx-background-color: WHITE;" text="7" GridPane.rowIndex="2">
+               <GridPane.margin>
+                  <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+               </GridPane.margin>
+               <font>
+                  <Font name="Rubik Medium" size="30.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" prefHeight="168.0" prefWidth="209.0" style="-fx-border-color: black; -fx-border-radius: 10; -fx-background-color: white;" text="8" GridPane.columnIndex="1" GridPane.rowIndex="2">
+               <GridPane.margin>
+                  <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+               </GridPane.margin>
+               <font>
+                  <Font name="Rubik Medium" size="30.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" prefHeight="121.0" prefWidth="148.0" style="-fx-border-color: black; -fx-border-radius: 10; -fx-background-color: white;" text="9" GridPane.columnIndex="2" GridPane.rowIndex="2">
+               <GridPane.margin>
+                  <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+               </GridPane.margin>
+               <font>
+                  <Font name="Rubik Medium" size="30.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" prefHeight="152.0" prefWidth="235.0" style="-fx-border-color: black; -fx-border-radius: 10; -fx-background-color: white;" text="0" GridPane.columnIndex="1" GridPane.rowIndex="3">
+               <GridPane.margin>
+                  <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+               </GridPane.margin>
+               <font>
+                  <Font name="Rubik Medium" size="30.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" prefHeight="149.0" prefWidth="211.0" style="-fx-border-color: black; -fx-border-radius: 10; -fx-background-color: white;" GridPane.columnIndex="2" GridPane.rowIndex="3">
+               <GridPane.margin>
+                  <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+               </GridPane.margin>
+            </Button>
+         </children>
+      </GridPane>
+      <Text layoutX="536.0" layoutY="137.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Enter Amount " wrappingWidth="146.6181543170519">
+         <font>
+            <Font name="Plus Jakarta Sans Regular" size="15.0" />
+         </font>
+      </Text>
+   </children>
+</AnchorPane>

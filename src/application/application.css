@@ -1,0 +1,14 @@
+#addCredit {
+	-fx-background-color: #F4CE14;
+	-fx-background-radius: 30;
+	-fx-border-color: black;
+	-fx-border-radius: 30;
+	-fx-font-family: "Plus Jakarta Sans Medium";
+	-fx-font-size: 12;
+}
+
+#addCredit:hover {
+	-fx-background-color: black;
+	-fx-text-fill: #F4CE14;
+	 transition: -fx-background-color 0.5s ease
+}
